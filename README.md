@@ -1,4 +1,4 @@
-# Ex.No: 7 - HOUGH TRANSFORM
+# EX : 08 Record Thresholding
 ### Developed By : HARISH KUMAR S
 ### Register Number : 212224230091
 
